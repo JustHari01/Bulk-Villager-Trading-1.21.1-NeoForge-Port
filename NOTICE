@@ -1,0 +1,9 @@
+Bulk Villager Trading (UNOFFICIAL) NeoForge port
+
+Based on Bulk Villager Trading by Bradley (bradcarnage):
+https://github.com/bradcarnage/Bulk-Villager-Trading
+
+The upstream project is MIT licensed. The original LICENSE file is retained.
+The upstream project icon is retained as the mod logo under the upstream project license.
+
+Port changes: NeoForge 1.21.1 metadata and build setup; client-thread-safe delayed restock scheduling; stale screen/menu and sold-out offer checks.

@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "computer.brads.bulktrade.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "bulktrade.refmap.json",
+  "mixins": [],
+  "client": [
+    "MerchantScreenMixin",
+    "MerchantMenuMixin",
+    "AbstractContainerScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "minVersion": "0.8.4"
+}
