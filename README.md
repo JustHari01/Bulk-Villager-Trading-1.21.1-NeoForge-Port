@@ -4,7 +4,7 @@ A client-side NeoForge port of [Bulk Villager Trading](https://github.com/bradca
 
 Port source: [JustHari01/Bulk-Villager-Trading-1.21.1-NeoForge-Port](https://github.com/JustHari01/Bulk-Villager-Trading-1.21.1-NeoForge-Port)
 
-After you shift-click a completed villager trade, the mod waits briefly and reselects that offer so Minecraft can refill its input slots. It does not attempt to refill an offer that is sold out. The delay runs outside the game thread; all screen, menu, and network operations are returned to the Minecraft client thread and are cancelled if the merchant screen closes or changes.
+After you shift-click a completed villager trade, the mod waits briefly and reselects that offer so Minecraft can refill its input slots. It does not attempt to refill an offer that is sold out. The delay runs outside the game thread; all screen, menu, and network operations are returned to the Minecraft client thread and are cancelled if the merchant screen closes, changes, or the player selects another offer.
 
 ## Requirements
 

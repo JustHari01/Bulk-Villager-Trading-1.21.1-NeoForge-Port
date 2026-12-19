@@ -75,6 +75,9 @@ public final class ClientRestockScheduler {
                 return;
             }
             taskPending = false;
+            if (selectedOffer != offerIndex) {
+                return;
+            }
         }
 
         Minecraft minecraft = Minecraft.getInstance();
