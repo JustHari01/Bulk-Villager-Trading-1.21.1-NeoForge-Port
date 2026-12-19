@@ -1,6 +1,6 @@
 # Bulk Villager Trading (UNOFFICIAL)
 
-A client-side NeoForge port of [Bulk Villager Trading](https://modrinth.com/mod/bulk-villager-trading) by Bradley (bradcarnage), adapted from the original MIT-licensed project for Minecraft 1.21.1.
+A client-side NeoForge port of [Bulk Villager Trading](https://github.com/bradcarnage/Bulk-Villager-Trading) by Bradley (bradcarnage), adapted from the original MIT-licensed project for Minecraft 1.21.1.
 
 Port source: [JustHari01/Bulk-Villager-Trading-1.21.1-NeoForge-Port](https://github.com/JustHari01/Bulk-Villager-Trading-1.21.1-NeoForge-Port)
 
